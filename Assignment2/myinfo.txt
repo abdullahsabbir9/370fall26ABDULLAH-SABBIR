@@ -1,3 +1,7 @@
 <abdullah> <ssabbir>
 Zip Code: 12345
+<<<<<<< HEAD
 Phone number:333-444-5555
+=======
+Github Username: abdullahsabbir9
+>>>>>>> a1d40f04eb83afe94b6effad09c25d7b0b196d57
